@@ -32,9 +32,8 @@ HIPAA Training Certificate (2026)
 
 ## Get in touch
 
-🎧 Voice introduction: https://drive.google.com/file/d/1JtrMxnppFfkyrC4dwmyqt4OYJzL7cQ3G/view?usp=drivesdk
-
-Call center and Patient Support: How to book an appointment https://drive.google.com/file/d/11w98CPmOOrZczPBfxLYYfrh4ERioiSkX/view?usp=sharing
+Telehealth Patient Support Demo: Registration, Insurance, Booking & Eligibility in OpenEMR (clear and professional, my top pick)
+https://drive.google.com/file/d/11w98CPmOOrZczPBfxLYYfrh4ERioiSkX/view?usp=sharing
 
 🎬 Sample call video: https://drive.google.com/file/d/17taEZybab_p0Wp-rbnvE5mP_D8HPR8zH/view?usp=sharing
 
