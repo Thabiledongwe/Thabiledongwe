@@ -4,11 +4,11 @@
 
 Based in Istanbul, Türkiye, available for US business hours.
 
-I help healthcare practices keep schedules full and patients on track. For 1.5+ years I've worked with a US telehealth provider, guiding patients from first contact to a confirmed appointment.
+I help healthcare practices keep schedules full and patients on track. For 2 years I've worked with a US telehealth provider, guiding patients from first contact to a confirmed appointment.
 
 ## What I do
-- Manage 20+ patient calls and support 85 patients weekly
-- Reschedule and confirm 30+ appointments daily
+- Manage 85+ patient calls and support 85 patients weekly
+- Reschedule and confirm 50+ appointments daily
 - Complete new patient intake and verify insurance details
 - Run recurring email follow-up cycles so nothing falls through
 - Keep CRM/EHR records accurate (Zoho Desk, EHR/EMR)
