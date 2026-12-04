@@ -35,6 +35,8 @@ HIPAA Training Certificate (2026)
 Telehealth Patient Support Demo: Registration, Insurance, Booking & Eligibility in OpenEMR 
 https://drive.google.com/file/d/11w98CPmOOrZczPBfxLYYfrh4ERioiSkX/view?usp=sharing
 
+Portfolio Patient intake, referral coordinator  and Insurance verifications https://drive.google.com/file/d/1wmRFt51-Tw6-jbwujoClAMk4fozuwrAl/view?usp=sharing
+
 🎬 Sample call video: https://drive.google.com/file/d/17taEZybab_p0Wp-rbnvE5mP_D8HPR8zH/view?usp=sharing
 
 📧 thabiledongwe9@gmail.com · 💼 LinkedIn: https://www.linkedin.com/in/thabile-dongwe/
